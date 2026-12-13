@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SẮC STUDIO — Thời trang tối giản đương đại</title>
+  <meta name="description" content="SẮC STUDIO — Bộ sưu tập thời trang thiết kế tối giản, chất liệu tự nhiên cao cấp dành cho phong cách sống hiện đại.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Miễn phí vận chuyển cho đơn từ <strong>999.000₫</strong> &bull; Nhập mã <strong>SAC10</strong> giảm 10% đơn đầu tiên</p>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-logo" aria-label="SẮC STUDIO Trang chủ">
+        <span class="brand-name">SẮC</span>
+        <span class="brand-sub">STUDIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#collection">Bộ sưu tập</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#story">Về chúng tôi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Tìm kiếm sản phẩm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistFilterBtn" aria-label="Sản phẩm yêu thích" title="Xem mục yêu thích">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 20.5s-7.5-4.7-9.5-9C.9 8.1 3 4.5 6.8 4.5c2.1 0 3.9 1.1 5.2 2.8 1.3-1.7 3.1-2.8 5.2-2.8 3.8 0 5.9 3.6 4.3 7-2 4.3-9.5 9-9.5 9z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn cart-btn" id="openCartBtn" aria-label="Mở giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 7h12l1.2 13H4.8L6 7z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="badge-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="container search-drawer-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input type="search" id="searchInput" placeholder="Tìm áo blazer, sơ mi lụa, quần tây, đầm midi..." autocomplete="off">
+        <button class="text-btn" id="clearSearchBtn">Đóng</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" hidden>
+    <aside class="mobile-nav-drawer">
+      <div class="mobile-nav-header">
+        <span class="brand-name">SẮC STUDIO</span>
+        <button class="icon-btn" id="closeMobileNavBtn" aria-label="Đóng menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#collection" class="mobile-nav-link">Bộ sưu tập Thu – Đông</a>
+        <a href="#products" class="mobile-nav-link">Tất cả sản phẩm</a>
+        <a href="#lookbook" class="mobile-nav-link">Lookbook</a>
+        <a href="#story" class="mobile-nav-link">Câu chuyện thương hiệu</a>
+        <a href="#newsletter" class="mobile-nav-link">Ưu đãi thành viên</a>
+      </nav>
+    </aside>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" id="collection">
+      <div class="hero-media">
+        <img src="assets/images/hero.jpg" alt="Bộ sưu tập Thu Đông SẮC STUDIO">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <span class="eyebrow">Bộ sưu tập Thu – Đông 2026</span>
+        <h1>Tối giản trong đường cắt,<br>tinh tế trong từng thớ vải.</h1>
+        <p class="hero-desc">
+          Những thiết kế ứng dụng cao từ linen tự nhiên, lụa tằm và len cashmere tuyển chọn,
+          tôn vinh vẻ đẹp điềm tĩnh và thanh lịch mỗi ngày.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Khám phá sản phẩm</a>
+          <a href="#lookbook" class="btn btn-ghost">Xem Lookbook</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Highlights Strip -->
+    <section class="section-strip">
+      <div class="container category-strip">
+        <button class="strip-card active" data-category="all">
+          <span class="strip-index">01</span>
+          <span class="strip-label">Tất cả thiết kế</span>
+        </button>
+        <button class="strip-card" data-category="ao-khoac">
+          <span class="strip-index">02</span>
+          <span class="strip-label">Áo khoác &amp; Blazer</span>
+        </button>
+        <button class="strip-card" data-category="ao">
+          <span class="strip-index">03</span>
+          <span class="strip-label">Áo sơ mi &amp; Len</span>
+        </button>
+        <button class="strip-card" data-category="quan-vay">
+          <span class="strip-index">04</span>
+          <span class="strip-label">Quần tây &amp; Chân váy</span>
+        </button>
+        <button class="strip-card" data-category="dam">
+          <span class="strip-index">05</span>
+          <span class="strip-label">Đầm thiết kế</span>
+        </button>
+        <button class="strip-card" data-category="phu-kien">
+          <span class="strip-index">06</span>
+          <span class="strip-label">Phụ kiện da</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="catalog-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Danh mục chọn lọc</span>
+            <h2>Thiết kế nổi bật</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-pills" id="filterPills" role="tablist" aria-label="Lọc theo danh mục">
+              <button class="pill active" data-category="all">Tất cả</button>
+              <button class="pill" data-category="ao-khoac">Áo khoác</button>
+              <button class="pill" data-category="ao">Áo</button>
+              <button class="pill" data-category="quan-vay">Quần &amp; Váy</button>
+              <button class="pill" data-category="dam">Đầm</button>
+              <button class="pill" data-category="phu-kien">Phụ kiện</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">Sắp xếp theo</label>
+              <select id="sortSelect" class="sort-select">
+                <option value="featured">Nổi bật nhất</option>
+                <option value="newest">Mới ra mắt</option>
+                <option value="price-asc">Giá: Thấp đến Cao</option>
+                <option value="price-desc">Giá: Cao đến Thấp</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="active-filter-bar" id="activeFilterBar" hidden>
+          <span id="activeFilterText"></span>
+          <button class="text-btn" id="resetFiltersBtn">Xóa bộ lọc</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>Không tìm thấy sản phẩm phù hợp với từ khóa hoặc bộ lọc hiện tại.</p>
+          <button class="btn btn-outline" id="emptyResetBtn">Xem tất cả sản phẩm</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook Split -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="container lookbook-grid">
+        <div class="lookbook-images">
+          <div class="lookbook-img-main">
+            <img src="assets/images/ao-khoac-trench.jpg" alt="Áo khoác Trench Dáng Dài">
+          </div>
+          <div class="lookbook-img-sub">
+            <img src="assets/images/tui-da.jpg" alt="Túi Tote Da Bò Minimal">
+          </div>
+        </div>
+
+        <div class="lookbook-copy">
+          <span class="eyebrow">Atelier &amp; Phom dáng</span>
+          <h2>Nghệ thuật mặc đẹp từ sự tiết chế</h2>
+          <p>
+            Mỗi phom áo tại SẮC STUDIO được hiệu chỉnh thủ công qua nhiều lần thử mẫu trên vóc dáng người Việt,
+            cân bằng giữa độ rủ tự nhiên của chất liệu và cấu trúc vai gọn gàng.
+          </p>
+          <ul class="lookbook-points">
+            <li><strong>Chất liệu minh bạch:</strong> 100% linen Bỉ, lụa tằm Bảo Lộc và len merino chứng nhận nguồn gốc.</li>
+            <li><strong>Bảng màu trung tính:</strong> Dễ dàng phối hợp chéo các món đồ trong tủ quần áo capsule.</li>
+            <li><strong>Sản xuất giới hạn:</strong> Tối ưu số lượng từng đợt để giảm tồn kho và giữ chuẩn may đo.</li>
+          </ul>
+          <a href="#products" class="btn btn-primary" id="lookbookShopBtn">Mua sắm bộ phối này</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Values -->
+    <section class="values-section" id="story">
+      <div class="container values-grid">
+        <article class="value-card">
+          <span class="value-num">01</span>
+          <h3>Chất liệu tự nhiên</h3>
+          <p>Ưu tiên sợi linen, cotton hữu cơ, lụa tằm và len mịn thoáng khí, thân thiện với làn da.</p>
+        </article>
+        <article class="value-card">
+          <span class="value-num">02</span>
+          <h3>Đổi trả linh hoạt 30 ngày</h3>
+          <p>Hỗ trợ đổi size miễn phí tại nhà trên toàn quốc nếu sản phẩm chưa vừa ý.</p>
+        </article>
+        <article class="value-card">
+          <span class="value-num">03</span>
+          <h3>Chỉnh sửa theo số đo</h3>
+          <p>Miễn phí lên gấu quần, chỉnh tay áo tại hệ thống showroom Hà Nội &amp; TP.HCM.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="container newsletter-box">
+        <div>
+          <span class="eyebrow">Đặc quyền thành viên</span>
+          <h2>Nhận ưu đãi 10% cho đơn hàng đầu tiên</h2>
+          <p>Cập nhật sớm các đợt ra mắt giới hạn và lịch hẹn thử đồ riêng tư.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Nhập địa chỉ email của bạn" required>
+          <button type="submit" class="btn btn-primary">Đăng ký</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <span class="brand-name">SẮC</span>
+          <span class="brand-sub">STUDIO</span>
+        </div>
+        <p>Thời trang tối giản đương đại, đề cao đường cắt chuẩn mực và chất liệu bền vững.</p>
+      </div>
+
+      <div>
+        <h4>Cửa hàng</h4>
+        <ul>
+          <li><a href="#products">Áo khoác &amp; Blazer</a></li>
+          <li><a href="#products">Áo sơ mi &amp; Len</a></li>
+          <li><a href="#products">Quần tây &amp; Chân váy</a></li>
+          <li><a href="#products">Đầm thiết kế</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="#story">Chính sách đổi trả</a></li>
+          <li><a href="#story">Hướng dẫn chọn size</a></li>
+          <li><a href="#story">Chăm sóc chất liệu</a></li>
+          <li><a href="#newsletter">Liên hệ tư vấn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Showroom</h4>
+        <ul>
+          <li>42 Lê Lợi, Quận 1, TP. Hồ Chí Minh</li>
+          <li>18 Tràng Tiền, Hoàn Kiếm, Hà Nội</li>
+          <li>Hotline: 1900 6868 (09:00 – 21:00)</li>
+          <li>hello@sacstudio.vn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 SẮC STUDIO. Bảo lưu mọi quyền.</p>
+      <p>Giao hàng toàn quốc &bull; Thanh toán khi nhận hàng hoặc chuyển khoản</p>
+    </div>
+  </footer>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button class="modal-close" id="closeProductModal" aria-label="Đóng chi tiết sản phẩm">&times;</button>
+      <div class="product-modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Giỏ hàng của bạn">
+      <div class="cart-header">
+        <h3>Giỏ hàng (<span id="drawerCartCount">0</span>)</h3>
+        <button class="icon-btn" id="closeCartBtn" aria-label="Đóng giỏ hàng">&times;</button>
+      </div>
+
+      <div class="shipping-progress" id="shippingProgress">
+        <p id="shippingProgressText">Mua thêm <strong>999.000₫</strong> để được miễn phí vận chuyển</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="shippingProgressFill"></div>
+        </div>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-footer" id="cartFooter">
+        <form class="promo-form" id="promoForm">
+          <input type="text" id="promoInput" placeholder="Mã giảm giá (thử: SAC10)">
+          <button type="submit" class="btn btn-outline">Áp dụng</button>
+        </form>
+        <p class="promo-feedback" id="promoFeedback" hidden></p>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Tạm tính</span>
+            <span id="cartSubtotal">0₫</span>
+          </div>
+          <div class="summary-row" id="discountRow" hidden>
+            <span>Giảm giá (<span id="appliedPromoCode"></span>)</span>
+            <span id="cartDiscount">-0₫</span>
+          </div>
+          <div class="summary-row">
+            <span>Phí vận chuyển</span>
+            <span id="cartShipping">30.000₫</span>
+          </div>
+          <div class="summary-row total">
+            <span>Tổng cộng</span>
+            <span id="cartTotal">0₫</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-full" id="checkoutBtn">Tiến hành đặt hàng</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop" hidden>
+    <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close" id="closeCheckoutModal" aria-label="Đóng thanh toán">&times;</button>
+      <div id="checkoutContent">
+        <div class="checkout-header">
+          <span class="eyebrow">Hoàn tất đơn hàng</span>
+          <h2 id="checkoutTitle">Thông tin giao hàng</h2>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="customerName">Họ và tên *</label>
+              <input type="text" id="customerName" required placeholder="Nguyễn Minh Anh">
+            </div>
+            <div class="form-field">
+              <label for="customerPhone">Số điện thoại *</label>
+              <input type="tel" id="customerPhone" required placeholder="0901 234 567">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="customerAddress">Địa chỉ nhận hàng *</label>
+            <input type="text" id="customerAddress" required placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành phố">
+          </div>
+
+          <div class="form-field">
+            <label for="customerNote">Ghi chú đơn hàng</label>
+            <input type="text" id="customerNote" placeholder="Ví dụ: Giao giờ hành chính, gọi trước khi giao">
+          </div>
+
+          <div class="form-field">
+            <label>Phương thức thanh toán</label>
+            <div class="payment-options">
+              <label class="radio-card">
+                <input type="radio" name="paymentMethod" value="COD" checked>
+                <span>Thanh toán khi nhận hàng (COD)</span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="paymentMethod" value="BANK">
+                <span>Chuyển khoản ngân hàng / VietQR</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="checkout-summary-box">
+            <div class="summary-row">
+              <span>Số lượng sản phẩm</span>
+              <span id="checkoutItemCount">0</span>
+            </div>
+            <div class="summary-row total">
+              <span>Thành tiền</span>
+              <span id="checkoutFinalTotal">0₫</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Xác nhận đặt hàng</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccess" class="checkout-success" hidden>
+        <div class="success-icon">&#10003;</div>
+        <span class="eyebrow">Đặt hàng thành công</span>
+        <h2>Cảm ơn bạn đã chọn SẮC STUDIO</h2>
+        <p>Mã đơn hàng của bạn là <strong id="orderCode">#SAC-2026</strong>. Chúng tôi sẽ gọi xác nhận trong vòng 30 phút.</p>
+        <div id="orderSummaryDetails" class="order-receipt"></div>
+        <button class="btn btn-primary" id="continueShoppingBtn">Tiếp tục mua sắm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
